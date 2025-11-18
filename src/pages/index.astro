@@ -1,11 +1,20 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from '../layouts/base.astro';
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title="My Astro Site">
+	<h1>My Astro Site</h1>
+	<p>This is an Astro-based blog site.</p>
+	<h2>All Posts</h2>
+	<ul>
+	<li><a href="/posts/cpp_general_tips/">C++ General Tips</a></li>
+	<li><a href="/posts/string/">String</a></li>
+	<li><a href="/posts/vector/">Vector</a></li>
+	</ul>  
+	<h2>Updates</h2>
+	<ul>
+		<li>2025.11.17: Add vector and string posts.</li>
+		<li>2025.11.16: Initial setup and add c++ tips.</li>
+	</ul>
+</BaseLayout>
+

@@ -1,0 +1,19 @@
+html {
+    background-color: antiquewhite;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    margin: 2rem;
+    width: 100%;
+    padding: 1rem;
+    line-height: 1.6;
+}
+footer {
+  background-color: var(--alternative-color);
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; 
+  flex-wrap: wrap; 
+}
